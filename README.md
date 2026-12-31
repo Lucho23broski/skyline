@@ -3,8 +3,6 @@
 <p align="center"><b>Le pides algo y lo hace en tu PC.</b><br>Un asistente para Windows que usa el mouse y el teclado por ti, con tu propia cuenta de ChatGPT o Claude.</p>
 <p align="center"><a href="https://github.com/Lucho23broski/skyline/releases/latest"><b>⬇ Descargar Skyline para Windows</b></a></p>
 
-<p align="center"><img src="bienvenida.png" width="720" alt="Bienvenida de Skyline"></p>
-
 ## Qué puede hacer
 
 - **Usa tu PC como una persona:** hace clic, escribe y abre apps, páginas y carpetas.
